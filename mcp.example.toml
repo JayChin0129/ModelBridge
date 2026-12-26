@@ -1,0 +1,4 @@
+[mcp_servers.modelbridge]
+command = 'D:\ModelBridge\modelbridge.exe'
+args = ["serve"]
+tool_timeout_sec = 180

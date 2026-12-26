@@ -1,0 +1,23 @@
+{
+  "Workspace": "",
+  "Model": "deepseek-flash",
+  "USD": {"Hit": 0.003, "Miss": 0.15, "Output": 0.6},
+  "CNYPerUSD": 0,
+  "RetentionDays": 0,
+  "Concurrency": 3,
+  "Lean": true,
+  "Projects": [
+    {
+      "ID": "RETAIN_ID_CREATED_BY_PROJECT_ADD",
+      "Name": "Demo",
+      "Root": "D:\\Projects\\Demo",
+      "Identity": "RETAIN_VOLUME_AND_FILE_ID",
+      "Enabled": false,
+      "Read": ["src/", "tests/", "tsconfig.json"],
+      "Write": ["src/", "tests/"],
+      "Deny": ["src/private/", "secrets/"],
+      "Tests": ["typescript", "vitest"],
+      "Model": "deepseek-flash"
+    }
+  ]
+}

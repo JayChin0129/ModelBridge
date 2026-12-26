@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="252" viewBox="0 0 1120 252" role="img" aria-labelledby="t d">
+<title id="t">ModelBridge</title><desc id="d">A local review gate connects Codex and DeepSeek.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#0b1527"/><stop offset="1" stop-color="#122a40"/></linearGradient>
+ <linearGradient id="span"><stop stop-color="#60e7cc"/><stop offset="1" stop-color="#849ffd"/></linearGradient>
+ <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.1" fill="#7694ba" opacity=".25"/></pattern>
+</defs>
+<rect width="1120" height="252" rx="18" fill="url(#bg)"/>
+<rect x="560" width="550" height="252" fill="url(#dots)"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="55" y="64" font-family="Consolas,monospace" font-size="16" fill="#65e2c3" letter-spacing="3">GO   /   MCP   /   WINDOWS</text>
+<text x="50" y="145" font-size="80" font-weight="700" letter-spacing="-3.5" fill="#f7faff">Model<tspan fill="#6de3cc">Bridge</tspan></text>
+<text x="54" y="198" font-size="23" fill="#c2d2e7">Delegate the code. Review the patch.</text>
+<g fill="none" stroke="url(#span)" stroke-linecap="round">
+<path d="M631 148H1046" stroke-width="5"/>
+<path d="M645 148Q708 131 740 70Q836 180 934 70Q969 129 1033 148" stroke-width="4"/>
+<path d="M740 60V174M934 60V174" stroke-width="8"/>
+<path d="M775 103V148M806 119V148M868 119V148M899 103V148M702 119V148M972 119V148" stroke-width="2"/>
+</g>
+<g stroke-width="3" fill="#0b1527"><circle cx="640" cy="148" r="9" stroke="#67e6cb"/><circle cx="1034" cy="148" r="9" stroke="#92adff"/></g>
+<path d="M837 113L868 126V150Q866 172 837 186Q808 172 806 150V126Z" fill="#122a40" stroke="#e3f4ff" stroke-width="3.5"/>
+<path d="M823 148l10 10 18-21" fill="none" stroke="#6de3cc" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<g text-anchor="middle" font-size="16" font-weight="600" fill="#d8e8f6"><text x="640" y="209">Codex</text><text x="837" y="209">Local approval</text><text x="1034" y="209">DeepSeek</text></g>
+</g></svg>

@@ -1,0 +1,47 @@
+# Local toolchains, profiles and release artifacts
+.tools/
+release/
+*.exe
+*.exe~
+*.zip
+*.bak
+*.tmp
+*.usage
+*.log
+*.jsonl
+__pycache__/
+node_modules/
+.env*
+*.key
+*.pem
+config.json
+config.toml
+*.csv
+.agents/
+# Only the four synthetic example inputs belong in source control.
+/example/*
+!/example/package.json
+!/example/package-lock.json
+!/example/Settings.cjs
+!/example/test.cjs
+/中文 路径*/
+/tmp*/
+/bench-*/
+
+# Machine-specific restrictions, team instructions and local test data
+/local_policy.go
+/AGENTS.md
+/.codex/
+*.pfx
+*.p12
+*.sqlite*
+*.db
+*.dump
+*.dmp
+*.der
+*.crt
+*.token
+*.secret
+*.local.*
+**/secrets/
+**/credentials/

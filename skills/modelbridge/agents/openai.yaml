@@ -1,0 +1,4 @@
+interface:
+  display_name: "ModelBridge"
+  short_description: "在已授权项目中让 DeepSeek 自主完成常规开发、测试与局部修正"
+  default_prompt: "使用 $modelbridge 判断哪些工作适合委派，按授权范围执行并审查结果。"
